@@ -64,6 +64,6 @@ MIT. See [LICENSE](LICENSE).
 ## Related
 
 This repo is part of a small cluster of practical Claude tooling:
-- [prompt-templates](https://github.com/0xelitesystem/prompt-templates), production prompts that target specific LLM failure modes
+- [failure-mode-prompts](https://github.com/0xelitesystem/failure-mode-prompts), production prompts that target specific LLM failure modes
 - [agent-skill-blueprints](https://github.com/0xelitesystem/agent-skill-blueprints), five reference Skill patterns
 - [readme-slop-checker](https://github.com/0xelitesystem/readme-slop-checker), audit a README for AI-generated cliches
